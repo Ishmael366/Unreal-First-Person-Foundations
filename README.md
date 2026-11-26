@@ -1,1 +1,19 @@
-Link to the tutorial:https://www.youtube.com/watch?v=1XjgLKrb4_M&t=4267s
+# First Person Foundations
+
+Unreal Engine project files, scenes and gameplay systems.
+
+## Open the project
+
+Open the `.uproject` file in a compatible Unreal Engine editor.
+
+## Included files
+
+- 2 Unreal project file(s)
+- 2 map file(s)
+- 250 asset file(s)
+
+## Demo status
+
+Source files are available. A verified playable demo is still required.
+
+Project documentation and notices are retained in [project notes](PROJECT_NOTES.md) and the source files.
